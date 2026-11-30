@@ -61,7 +61,7 @@ function getDayName(date) {
     'Saturday',
   ];
 
-  return weekDays[new Date(date).getUTCDate()];
+  return weekDays[new Date(date).getUTCDay()];
 }
 
 /**
