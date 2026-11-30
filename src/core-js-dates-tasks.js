@@ -58,7 +58,7 @@ function getDayName(date) {
     'Wednesday',
     'Thursday',
     'Friday',
-    'Saturday'
+    'Saturday',
   ];
 
   return weekDays[new Date(date).getUTCDate()];
